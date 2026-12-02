@@ -3,10 +3,10 @@
 Summary:	Programmable DNS resolver class for offline emulation of DNS
 Name:		perl-%{modname}
 Version:	0.009
-Release:	2
+Release:	3
 License:	GPLv2 or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/dist/Net-DNS-Resolver-Programmable
 Source0:	http://search.cpan.org/CPAN/authors/id/J/JM/JMEHNLE/net-dns-resolver-programmable/%{modname}-v%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	make
